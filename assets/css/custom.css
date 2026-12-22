@@ -4,9 +4,6 @@ html {
 }
 
 @media (max-width: 767px) {
-    html {
-        font-size: 10.5pt;
-    }
     h1 {
         font-size: 1.8rem;
     }
