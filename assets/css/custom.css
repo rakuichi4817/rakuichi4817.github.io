@@ -129,6 +129,15 @@ html.dark article > #single_header + section {
     border-color: rgb(var(--color-neutral-700));
 }
 
+@media (width < 640px) {
+    article > #single_header + section {
+        /* テーマの max-w-full を解除し、記事の枠だけを左右に広げる */
+        max-width: none;
+        margin-inline: -4px;
+        padding-inline: 9px;
+    }
+}
+
 @media (width >= 640px) {
     article > #single_header + section {
         padding: 1.2rem 1.2rem 1.4rem;
