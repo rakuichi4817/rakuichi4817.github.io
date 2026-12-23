@@ -7,6 +7,14 @@ html {
     h1 {
         font-size: 1.8rem;
     }
+
+    .article-content {
+        font-size: 0.9375rem;
+    }
+
+    .article-content p {
+        line-height: 1.75;
+    }
 }
 
 .py-1 {
