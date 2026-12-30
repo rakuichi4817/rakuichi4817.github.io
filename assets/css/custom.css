@@ -25,6 +25,15 @@ html {
     max-width: none;
 }
 
+.article-content img.summary-image {
+    max-height: 360px;
+    width: auto;
+    margin-inline: auto;
+}
+
+.summary-carousel [data-twe-carousel-item] img {
+    object-fit: contain;
+}
 
 div.emb {
     display: inline-block;
