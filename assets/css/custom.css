@@ -31,6 +31,11 @@ html {
     margin-inline: auto;
 }
 
+/* Blowfishの背景画像用の重なり順をカルーセル内だけ解除する */
+[data-twe-carousel-item] > .single_hero_background {
+    z-index: auto;
+}
+
 .summary-carousel [data-twe-carousel-item] img {
     object-fit: contain;
 }
