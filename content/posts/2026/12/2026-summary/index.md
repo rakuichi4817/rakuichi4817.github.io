@@ -3,7 +3,7 @@ title: "2026年の振り返りと2027年の目標"
 date: 2026-12-30T21:00:00+09:00
 description: "2026年の仕事とプライベートを振り返り、2027年の目標を。"
 summary: "毎年恒例の振り返りでございます。"
-draft: true
+draft: false
 heroStyle: simple
 categories:
   - 日常
