@@ -31,12 +31,7 @@ html {
     margin-inline: auto;
 }
 
-/* Blowfishの背景画像用の重なり順をカルーセル内だけ解除する */
-[data-twe-carousel-item] > .single_hero_background {
-    z-index: auto;
-}
-
-.summary-carousel [data-twe-carousel-item] img {
+.summary-carousel .carousel-slide img {
     object-fit: contain;
 }
 
@@ -99,16 +94,21 @@ html.dark #menu-blur {
     background-image: none !important;
 }
 
-html:not(.dark) body {
+/* 背景画像があるページではテーマの背景色を使う */
+html:not(.dark) body:not(:has(#background-image, #background-image-main, #background-canvas)) {
     background: rgb(var(--color-neutral-100));
 }
 
-html:not(.dark) body.home-theme-bg {
-    background: rgb(var(--color-neutral));
+@media (width <= 768px) and (prefers-reduced-motion: no-preference) {
+    body > header > .fixed {
+        transition: transform 200ms ease-out;
+    }
 }
 
-html:not(.dark) body.hero-has-background {
-    background: rgb(var(--color-neutral));
+@media (width < 768px) {
+    body {
+        padding-inline: calc(var(--spacing) * 3);
+    }
 }
 
 @media (width >= 768px) and (width < 1024px) {

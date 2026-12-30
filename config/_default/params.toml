@@ -40,12 +40,13 @@ smartTOCHideUnfocusedChildren = false
   showRecent = true
   showRecentItems = 6
   showMoreLink = true
-  showMoreLinkDest = "posts"
+  showMoreLinkDest = "/posts/"
   cardView = true
   cardViewScreenWidth = false
   layoutBackgroundBlur = true # only used when layout equals background
 
 [article]
+  contentWidth = "full"
   showDate = true
   showViews = false
   showLikes = false

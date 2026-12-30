@@ -39,11 +39,13 @@
   {{ end }}
 
   {{ with first $limit $related }}
-    <h2 class="mt-8 text-2xl font-extrabold mb-10">{{ i18n "article.related_articles" | emojify }}</h2>
-    <section class="w-full grid gap-1">
-      {{ range . }}
-        {{ partial "article-link/simple.html" . }}
-      {{ end }}
-    </section>
+    <div class="article-related">
+      <h2 class="mt-8 text-2xl font-extrabold mb-10">{{ i18n "article.related_articles" | emojify }}</h2>
+      <section class="article-list w-full grid gap-1">
+        {{ range . }}
+          {{ partial "article-link/simple.html" . }}
+        {{ end }}
+      </section>
+    </div>
   {{ end }}
 {{ end }}
