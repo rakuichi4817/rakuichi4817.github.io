@@ -15,14 +15,15 @@ enableCodeCopy = true
 mainSections = ["posts"]
 # robots = "all"
 
-disableImageOptimization = true
-
 defaultBackgroundImage = "img/2018_vissel.jpg"
 defaultFeaturedImage = "img/top-cover.jpg"
 
 highlightCurrentMenuArea = true
 smartTOC = true
 smartTOCHideUnfocusedChildren = false
+
+[seo]
+  metaDescriptionOrder = ["description", "summary", "site"]
 
 [header]
   layout = "fixed-fill-blur" # valid options: basic, fixed, fixed-fill, fixed-fill-blur
@@ -87,7 +88,7 @@ smartTOCHideUnfocusedChildren = false
   groupByYear = true
   cardView = true
   cardViewScreenWidth = false
-  constrainItemsWidth = true
+  constrainItemsWidth = false
 
 [sitemap]
   excludedKinds = ["taxonomy", "term"]

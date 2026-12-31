@@ -1,72 +1,22 @@
-<a rel="me" href="https://masto.ai/@blowfish"></a>
-
 <script>
   (function() {
-    const MOBILE_BREAKPOINT = 768
-    const HIDE_THRESHOLD = 100
-    const SHOW_AT_TOP_THRESHOLD = 50
-    let lastScrollTop = 0
+    const header = document.querySelector('body > header .main-menu')?.closest('.fixed')
+    if (!header) return
 
-    function getHeader() {
-      return document.querySelector('body > header .main-menu')?.closest('.fixed')
+    const mobile = window.matchMedia('(max-width: 768px)')
+    const menu = document.getElementById('mobile-menu-toggle')
+    let lastY = window.scrollY
+
+    // スマホで下に読み進めている間だけヘッダーを隠す。
+    function updateHeader() {
+      const y = Math.max(0, window.scrollY)
+      const hide = mobile.matches && !menu?.checked && y > 100 && y > lastY
+      header.style.transform = hide ? 'translateY(-100%)' : ''
+      lastY = y
     }
 
-    function isMobileMenuOpen() {
-      const menuToggle = document.getElementById('mobile-menu-toggle')
-      return !!(menuToggle && menuToggle.checked)
-    }
-
-    function handleScroll() {
-      const header = getHeader()
-      if (!header) return
-
-      if (window.innerWidth > MOBILE_BREAKPOINT) {
-        header.style.transform = ''
-        return
-      }
-
-      const scrollTop = window.pageYOffset || document.documentElement.scrollTop
-
-      if (isMobileMenuOpen()) {
-        header.style.transform = ''
-        lastScrollTop = scrollTop
-        return
-      }
-
-      if (scrollTop <= SHOW_AT_TOP_THRESHOLD) {
-        header.style.transform = ''
-        lastScrollTop = scrollTop
-        return
-      }
-
-      if (scrollTop > lastScrollTop && scrollTop > HIDE_THRESHOLD) {
-        header.style.transform = 'translateY(-100%)'
-      } else if (scrollTop < lastScrollTop) {
-        header.style.transform = ''
-      }
-
-      lastScrollTop = Math.max(scrollTop, 0)
-    }
-
-    function throttle(func, wait) {
-      let timeout
-      return function(...args) {
-        clearTimeout(timeout)
-        timeout = setTimeout(function() {
-          func.apply(null, args)
-        }, wait)
-      }
-    }
-
-    const throttledScroll = throttle(handleScroll, 16)
-    const throttledResize = throttle(handleScroll, 100)
-    window.addEventListener('scroll', throttledScroll, { passive: true })
-    window.addEventListener('resize', throttledResize, { passive: true })
-    document.addEventListener('change', function(event) {
-      if (event.target && event.target.id === 'mobile-menu-toggle') {
-        handleScroll()
-      }
-    })
-    handleScroll()
+    window.addEventListener('scroll', updateHeader, { passive: true })
+    mobile.addEventListener('change', updateHeader)
+    menu?.addEventListener('change', updateHeader)
   })()
 </script>

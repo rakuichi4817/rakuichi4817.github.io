@@ -1,5 +1,5 @@
 [tools]
-hugo = "latest"
+hugo = "0.173.2"
 
 [tasks.dev]
 run = "hugo server --buildDrafts --buildFuture --disableFastRender --renderToMemory --bind 0.0.0.0"

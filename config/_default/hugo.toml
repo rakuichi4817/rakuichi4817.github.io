@@ -16,7 +16,8 @@ buildFuture = false
 [pagination]
   pagerSize = 12
 
-googleAnalytics = "G-R2ZS06ZJVQ"
+[services.googleAnalytics]
+  id = "G-R2ZS06ZJVQ"
 
 [permalinks]
   posts = '/posts/:2006/:contentbasename/'
@@ -42,33 +43,18 @@ googleAnalytics = "G-R2ZS06ZJVQ"
 [outputs]
   home = ["HTML", "RSS", "JSON"]
 
+[search]
+  enable = true
+
+  # 記事に加えて、タグやカテゴリなどの一覧ページも検索対象にする。
+  [[search.includes]]
+    kind = "*"
+
 [related]
   includeNewer = true
   threshold = 0
   toLower = true
 
-    [[related.indices]]
-        name = "tags"
-        weight = 100
-
-    [[related.indices]]
-        name = "categories"
-        weight = 100
-
-    [[related.indices]]
-        name = "series"
-        weight = 50
-
-    # [[related.indices]]
-    #     name = "authors"
-    #     weight = 20
-
-    # [[related.indices]]
-    #     name = "date"
-    #     weight = 10
-
-    # [[related.indices]]
-    #   applyFilter = false
-    #   name = 'fragmentrefs'
-    #   type = 'fragments'
-    #   weight = 10
+  [[related.indices]]
+    name = "tags"
+    weight = 100

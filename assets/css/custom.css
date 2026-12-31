@@ -1,9 +1,21 @@
+/* 日本語のフォントと行間 */
 html {
-    font-size: 12pt;
     font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Helvetica Neue", Helvetica, "Hiragino Sans", Arial, "Yu Gothic", Meiryo, sans-serif;
 }
 
-@media (max-width: 767px) {
+.article-content p {
+    font-family: "Sawarabi Gothic", "Zen Kaku Gothic New", "Noto Sans JP", "Helvetica Neue", Helvetica, "Hiragino Sans", Arial, "Yu Gothic", Meiryo, sans-serif;
+    line-height: 1.85;
+}
+
+/* 目次の見出し・PCの目次・本文上下のシリーズ欄 */
+.toc summary,
+#TableOfContents,
+.article-body > details > :is(summary, div) {
+    font-size: 0.85rem;
+}
+
+@media (width < 768px) {
     h1 {
         font-size: 1.8rem;
     }
@@ -17,86 +29,62 @@ html {
     }
 }
 
-.py-1 {
-    font-size: 0.85rem;
+/* ページ左右の余白 */
+body {
+    padding-inline: 0.75rem;
 }
 
-.max-w-prose {
-    max-width: none;
-}
-
-.article-content img.summary-image {
-    max-height: 360px;
-    width: auto;
-    margin-inline: auto;
-}
-
-.summary-carousel .carousel-slide img {
-    object-fit: contain;
-}
-
-div.emb {
-    display: inline-block;
-    width: 100%;
-}
-
-div.emb img {
-    border-radius: 15px;
-    width: 35%;
-    max-width: 350px;
-    margin: 5px;
-    margin-right: 20px;
-}
-
-@media (max-width: 767px) {
-    div.emb img {
-        border-radius: 15px;
-        width: 40%;
-        margin: 10px;
+@media (width >= 768px) {
+    body {
+        padding-inline: 3rem;
     }
 }
 
-@media (min-width: 1024px) {
-    .lg\:grid-cols-3 {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+@media (width >= 1024px) {
+    body {
+        padding-inline: 6rem;
     }
 }
 
-@media (min-width: 1280px) {
-    .xl\:grid-cols-3 {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-}
-
-@media (min-width: 1536px) {
-    .\32xl\:grid-cols-4 {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-}
-
-article p {
-    font-family: "Sawarabi Gothic", "Zen Kaku Gothic New", "Noto Sans JP", "Helvetica Neue", Helvetica, "Hiragino Sans", Arial, "Yu Gothic", Meiryo, sans-serif;
-    line-height: 1.85;
-}
-
-#TableOfContents {
-    max-width: 100% !important;
-    font-size: 0.85rem;
-}
-
-html:not(.dark) #menu-blur {
-    background-color: rgb(255 255 255 / 0.85) !important;
-    background-image: none !important;
-}
-
-html.dark #menu-blur {
-    background-color: rgb(0 0 0 / 0.85) !important;
-    background-image: none !important;
-}
-
-/* 背景画像があるページではテーマの背景色を使う */
+/* 記事の枠と背景。背景画像があるページはテーマの背景色を使う */
 html:not(.dark) body:not(:has(#background-image, #background-image-main, #background-canvas)) {
     background: rgb(var(--color-neutral-100));
+}
+
+.article-layout > section {
+    background: rgb(var(--color-neutral));
+    border: 1px solid rgb(var(--color-neutral-200));
+    border-radius: 12px;
+    padding: 1.2rem 1.2rem 1.4rem;
+}
+
+.dark .article-layout > section {
+    background: rgb(var(--color-neutral-800));
+    border-color: rgb(var(--color-neutral-700));
+}
+
+@media (width < 640px) {
+    .article-layout > section {
+        /* 本文の枠だけを左右に広げる */
+        max-width: none;
+        margin-inline: -4px;
+        padding: 0.6rem 9px;
+    }
+}
+
+/* 前後の記事リンクが両方あるときだけ、間隔と折り返しを調整する */
+.article-layout > footer hr + div:has(> span:first-child a):has(> span:last-child a) {
+    column-gap: 1.75rem;
+    text-wrap: pretty;
+}
+
+/* 固定ヘッダー */
+#menu-blur {
+    background: rgb(255 255 255 / 0.85);
+}
+
+.dark #menu-blur {
+    background: rgb(0 0 0 / 0.85);
 }
 
 @media (width <= 768px) and (prefers-reduced-motion: no-preference) {
@@ -105,55 +93,13 @@ html:not(.dark) body:not(:has(#background-image, #background-image-main, #backgr
     }
 }
 
-@media (width < 768px) {
-    body {
-        padding-inline: calc(var(--spacing) * 3);
-    }
+/* 振り返り記事の写真 */
+.article-content img.summary-image {
+    max-height: 360px;
+    width: auto;
+    margin-inline: auto;
 }
 
-@media (width >= 768px) and (width < 1024px) {
-    body {
-        padding-inline: calc(var(--spacing) * 12);
-    }
-}
-
-@media (width >= 1024px) {
-    body {
-        padding-inline: calc(var(--spacing) * 24);
-    }
-}
-
-
-.article-content {
-    background: transparent;
-    border: 0;
-    border-radius: 0;
-    padding: 0;
-}
-
-article > #single_header + section {
-    background: rgb(var(--color-neutral));
-    border: 1px solid rgb(var(--color-neutral-200));
-    border-radius: 12px;
-    padding: 0.6rem;
-}
-
-html.dark article > #single_header + section {
-    background: rgb(var(--color-neutral-800));
-    border-color: rgb(var(--color-neutral-700));
-}
-
-@media (width < 640px) {
-    article > #single_header + section {
-        /* テーマの max-w-full を解除し、記事の枠だけを左右に広げる */
-        max-width: none;
-        margin-inline: -4px;
-        padding-inline: 9px;
-    }
-}
-
-@media (width >= 640px) {
-    article > #single_header + section {
-        padding: 1.2rem 1.2rem 1.4rem;
-    }
+.summary-carousel .carousel-slide img {
+    object-fit: contain;
 }
