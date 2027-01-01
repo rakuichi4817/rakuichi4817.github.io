@@ -73,9 +73,9 @@ series_order: 4
 - ミュージカル「ジャージー・ボーイズ」
 
 {{< gallery >}}
-{{< figure src="miss-saigon.jpg" caption="梅田芸術劇場" alt="梅田芸術劇場" class="grid-w33">}}
-{{< figure src="harrypotter.jpg" caption="赤坂ACTシアター" alt="赤坂ACTシアター" class="grid-w33">}}
-{{< figure src="jersy-boys.jpg" caption="新歌舞伎座" alt="新歌舞伎座" class="grid-w33">}}
+{{< figure src="miss-saigon.jpg" caption="梅田芸術劇場" alt="梅田芸術劇場" figureClass="grid-w33">}}
+{{< figure src="harrypotter.jpg" caption="赤坂ACTシアター" alt="赤坂ACTシアター" figureClass="grid-w33">}}
+{{< figure src="jersy-boys.jpg" caption="新歌舞伎座" alt="新歌舞伎座" figureClass="grid-w33">}}
 {{< /gallery >}}
 
 初めてジャニーズのライブに参加したり、舞台を見に東京に行ったりとかなり楽しめました。大阪城ホールや、新歌舞伎座、赤坂ACTシアター、いろいろな劇場に行けたのもよかったです。

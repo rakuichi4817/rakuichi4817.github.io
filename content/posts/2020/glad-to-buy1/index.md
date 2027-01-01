@@ -78,9 +78,9 @@ iPhone8（写真右側）をずっと愛用していましたが、今更なが�
 2,000前後で買えるのでとりあえず買ってみても良いかと思います。今年買った中でもトップレベルに気に入っている商品です。
 
 {{< gallery >}}
-{{< figure src="mujina-pc-stand0.jpg" caption="mujina pcスタンド1" class="grid-w33">}}
-{{< figure src="featured-mujina-pc-stand1.jpg" caption="mujina pcスタンド2" class="grid-w33">}}
-{{< figure src="mujina-pc-stand2.jpg" caption="実際に使って見た" class="grid-w33">}}
+{{< figure src="mujina-pc-stand0.jpg" caption="mujina pcスタンド1" figureClass="grid-w33">}}
+{{< figure src="featured-mujina-pc-stand1.jpg" caption="mujina pcスタンド2" figureClass="grid-w33">}}
+{{< figure src="mujina-pc-stand2.jpg" caption="実際に使って見た" figureClass="grid-w33">}}
 {{< /gallery >}}
 
 ## その他
@@ -100,9 +100,9 @@ iPhone8（写真右側）をずっと愛用していましたが、今更なが�
 - 剥がれやすいときもあるのでおすすめ度は★2つ
 
 {{< gallery >}}
-{{< figure src="sticker01.jpg" caption="貼ってみた" class="grid-w33">}}
-{{< figure src="sticker02.jpg" caption="ロゴとスヌーピー" class="grid-w33">}}
-{{< figure src="sticker03.jpg" caption="かわいい" class="grid-w33">}}
+{{< figure src="sticker01.jpg" caption="貼ってみた" figureClass="grid-w33">}}
+{{< figure src="sticker02.jpg" caption="ロゴとスヌーピー" figureClass="grid-w33">}}
+{{< figure src="sticker03.jpg" caption="かわいい" figureClass="grid-w33">}}
 {{< /gallery >}}
 
 ### AfternoonTea PEANUTS/ステンレスマグカップ：おすすめ度 ★★★
@@ -131,8 +131,8 @@ iPhone8（写真右側）をずっと愛用していましたが、今更なが�
 勉強意欲が湧いたり、外で自分のノート見直す気になります。
 
 {{< gallery >}}
-{{< figure src="note-cover1.jpg" caption="ノートカバー" class="grid-w45">}}
-{{< figure src="note-cover2.jpg" caption="開いた様子" class="grid-w45">}}
+{{< figure src="note-cover1.jpg" caption="ノートカバー" figureClass="grid-w45">}}
+{{< figure src="note-cover2.jpg" caption="開いた様子" figureClass="grid-w45">}}
 {{< /gallery >}}
 
 ## まとめ

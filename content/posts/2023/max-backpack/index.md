@@ -94,8 +94,8 @@ Able Carryはクラウドファンディングで資金調達した香港発の�
 質感もしっかりしていますし、シンプルながら地味でもなく個人的にはばっちりのデザインです。
 
 {{< gallery >}}
-{{< figure src="maxbackpack02.jpeg" caption="バックパック比較1" alt="バックパック比較1" class="grid-w45">}}
-{{< figure src="maxbackpack03.jpeg" caption="マンティスより厚みはほぼ同じ" alt="バックパック比較2" class="grid-w45">}}
+{{< figure src="maxbackpack02.jpeg" caption="バックパック比較1" alt="バックパック比較1" figureClass="grid-w45">}}
+{{< figure src="maxbackpack03.jpeg" caption="マンティスより厚みはほぼ同じ" alt="バックパック比較2" figureClass="grid-w45">}}
 {{< /gallery >}}
 
 実際に1泊の出張で、PCやその他のガジェット、衣類や化粧品などを入れて利用しましたが、かなり余裕がありました。また、結構な時間バッグを背負って過ごしましたが、肩ひもがしっかりしていて厚みもあるので、重さの割に負担が軽減されました。Able Carryのバックパックは、軽量であることが強みの1つで、背負い心地も良いです。新バージョンのマンティス26と比較しても、十分に優れていると思います。
@@ -109,9 +109,9 @@ Able Carryはクラウドファンディングで資金調達した香港発の�
 まず、メインの収納スペースです。下の画像の通り、一般的なファイルを収納してもこの高さの余裕があります。奥行きは若干わかりにくいですが、13〜18cm程度と思っていただければよいと思います（底の方が狭い）。外側の開閉部分にも2か所、ちょっとした収納スペースがあります。
 
 {{< gallery >}}
-{{< figure src="maxbackpack-main01.jpeg" caption="ファイルを入れて" alt="メイン収納1" class="grid-w33">}}
-{{< figure src="maxbackpack-main02.jpeg" caption="カラビナをつける部分" alt="メイン収納2" class="grid-w33">}}
-{{< figure src="maxbackpack-main03.jpeg" caption="内側にボトル入れ" alt="メイン収納3" class="grid-w33">}}
+{{< figure src="maxbackpack-main01.jpeg" caption="ファイルを入れて" alt="メイン収納1" figureClass="grid-w33">}}
+{{< figure src="maxbackpack-main02.jpeg" caption="カラビナをつける部分" alt="メイン収納2" figureClass="grid-w33">}}
+{{< figure src="maxbackpack-main03.jpeg" caption="内側にボトル入れ" alt="メイン収納3" figureClass="grid-w33">}}
 {{< /gallery >}}
 
 また、カラビナをつける部分がたくさん用意されており、写真ではわかりやすいように白いフックもつけています。高い位置に小物入れをひっかければより便利な使い方ができそうです。さらに、ボトルを入れられるところもあります。MaxBackpackは基本的にボトル入れが内側にある設計になっているので見た目がすっきりします。
@@ -123,9 +123,9 @@ Max Backpackのグッドポイントの1つとして、PCなどを入れる収�
 自分はここにPCやタブレット、書籍などを入れて持ち運んでいます。また、ファスナー付きの小物入れには目薬や画面拭きを入れています。
 
 {{< gallery >}}
-{{< figure src="maxbackpack-sub01-01.jpeg" caption="ファスナー付き小物入れ" alt="サブ収納1-1" class="grid-w33" >}}
-{{< figure src="maxbackpack-sub01-02.jpeg" caption="PC用のクッション付き収納" alt="サブ収納1-2" class="grid-w33">}}
-{{< figure src="maxbackpack-sub01-03.jpeg" caption="浅めの収納" alt="サブ収納1-3" class="grid-w33">}}
+{{< figure src="maxbackpack-sub01-01.jpeg" caption="ファスナー付き小物入れ" alt="サブ収納1-1" figureClass="grid-w33" >}}
+{{< figure src="maxbackpack-sub01-02.jpeg" caption="PC用のクッション付き収納" alt="サブ収納1-2" figureClass="grid-w33">}}
+{{< figure src="maxbackpack-sub01-03.jpeg" caption="浅めの収納" alt="サブ収納1-3" figureClass="grid-w33">}}
 {{< /gallery >}}
 
 #### その他サブ収納
@@ -135,10 +135,10 @@ Max Backpackのグッドポイントの1つとして、PCなどを入れる収�
 やはり、ボトルや折り畳み傘を隠しながら収納できるのが良いですね。注意点としては、サイドの収納に物を入れるとメイン収納が多少圧迫される点です。
 
 {{< gallery >}}
-{{< figure src="maxbackpack-sub02.jpeg" caption="ボトルや折り畳み傘を収納可" alt="サブ収納2" class="grid-w45">}}
-{{< figure src="maxbackpack-sub03.jpeg" caption="財布等を収納可" alt="サブ収納3" class="grid-w45">}}
-{{< figure src="maxbackpack-sub04.jpeg" caption="ボトル等収納可" alt="サブ収納1" class="grid-w45">}}
-{{< figure src="maxbackpack-sub05.jpeg" caption="小物入れ" alt="サブ収納1" class="grid-w45">}}
+{{< figure src="maxbackpack-sub02.jpeg" caption="ボトルや折り畳み傘を収納可" alt="サブ収納2" figureClass="grid-w45">}}
+{{< figure src="maxbackpack-sub03.jpeg" caption="財布等を収納可" alt="サブ収納3" figureClass="grid-w45">}}
+{{< figure src="maxbackpack-sub04.jpeg" caption="ボトル等収納可" alt="サブ収納1" figureClass="grid-w45">}}
+{{< figure src="maxbackpack-sub05.jpeg" caption="小物入れ" alt="サブ収納1" figureClass="grid-w45">}}
 {{< /gallery >}}
 
 ## ウーンな点

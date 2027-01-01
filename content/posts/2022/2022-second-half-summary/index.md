@@ -70,8 +70,8 @@ series_order: 3
 最近は、音・音楽や映像に特徴がある作品に関しては、IMAXシアターのようなちょっと特別な劇場で見るようにしています。今まではあまり気にしていなかったのですが、せっかく映画館に行くわけですし良い環境で聞きたいので。そのきっかけになったのは、話題の「トップガン・マーヴェリック」です。
 
 {{< gallery >}}
-{{< figure src="imax.jpg" caption="西宮IMAXシアター" alt="西宮IMAXシアター" class="grid-w45">}}
-{{< figure src="4dx.jpg" caption="姫路4DXScreen" alt="姫路4DXScreen" class="grid-w45">}}
+{{< figure src="imax.jpg" caption="西宮IMAXシアター" alt="西宮IMAXシアター" figureClass="grid-w45">}}
+{{< figure src="4dx.jpg" caption="姫路4DXScreen" alt="姫路4DXScreen" figureClass="grid-w45">}}
 {{< /gallery >}}
 
 もともと見に行くつもりだったのですが、先に見に行った友人から「できるならIMAXで見たほうが良い！」と言われIMAXで鑑賞。エンジン音が体の芯まで響く感じがして、臨場感のすごさに感動しました。ドッグファイトシーンの緊張感、迫力それらのすべてが、普段見に行く映画館とは比べ物になりませんでした。

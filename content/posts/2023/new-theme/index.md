@@ -38,8 +38,8 @@ tags:
 例えば、記事の一覧をカードタイプや通常のリストタイプへの切り替え機能があります（下図参照）。設定ファイル（.toml）上で `true` と `false` を切り替えるだけで実現でき非常に簡単です。他にも様々な設定を切り替えることができます。
 
 {{< gallery >}}
-{{< figure src="home1.webp" class="grid-w45">}}
-{{< figure src="home2.png" class="grid-w45">}}
+{{< figure src="home1.webp" figureClass="grid-w45">}}
+{{< figure src="home2.png" figureClass="grid-w45">}}
 {{< /gallery >}}
 
 またこちらのテーマ自体、CSSフレームワーク「Tailwind CSS 3.0」を利用しているので、自分でCSSを適用することも簡単にできます。実際このブログも、元テーマから少し手を加えています。
@@ -49,10 +49,10 @@ tags:
 各記事単位でも設定値を書き換えることで、以下のようにサムネイル画像の表示を切り替えることができます。
 
 {{< gallery >}}
-{{< figure src="simple.png" caption="simple" class="grid-w50 md:grid-w33 xl:grid-w25">}}
-{{< figure src="big.webp" caption="big" class="grid-w50 md:grid-w33 xl:grid-w25">}}
-{{< figure src="background.png" caption="background" class="grid-w50 md:grid-w33 xl:grid-w25">}}
-{{< figure src="thumbAndBackground.webp" caption="thumbAndBackground" class="grid-w50 md:grid-w33 xl:grid-w25">}}
+{{< figure src="simple.png" caption="simple" figureClass="grid-w50 md:grid-w33 xl:grid-w25">}}
+{{< figure src="big.webp" caption="big" figureClass="grid-w50 md:grid-w33 xl:grid-w25">}}
+{{< figure src="background.png" caption="background" figureClass="grid-w50 md:grid-w33 xl:grid-w25">}}
+{{< figure src="thumbAndBackground.webp" caption="thumbAndBackground" figureClass="grid-w50 md:grid-w33 xl:grid-w25">}}
 {{< /gallery >}}
 
 ## shortcodesの充実
