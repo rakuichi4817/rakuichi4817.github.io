@@ -1,6 +1,9 @@
 ---
 title: "Python（slim）コンテナをLambdaで動かすためのDockerFile"
 date: 2023-12-19
+lastmod: 2023-12-19
+imageFit: contain
+imageFitFeature: contain
 description: "Pipenvでライブラリを管理しつつPythonのslim系イメージをベースにして、Lambda関数をコンテナ形式で作成します"
 summary: "Pipenvでライブラリを管理しつつPythonのslim系イメージをベースにして、Lambda関数をコンテナ形式で作成します"
 draft: false

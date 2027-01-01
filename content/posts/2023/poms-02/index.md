@@ -2,6 +2,7 @@
 title: "FastAPI×MKDocs（×GitHub Pages）でドキュメント生成"
 date: 2023-02-21
 lastmod: 2023-11-29
+imageFit: contain
 description: "MKDocsで作成するドキュメントに、FastAPIで生成されるSwaggerを表示します"
 draft: false
 categories:

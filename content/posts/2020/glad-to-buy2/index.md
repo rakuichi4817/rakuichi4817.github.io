@@ -1,6 +1,7 @@
 ---
 title: "2020年に買ってよかったもの vol.2"
 date: 2020-12-13T22:25:00+09:00
+lastmod: 2020-12-13T22:25:00+09:00
 description: "2020年に買ってよかったもの（充電機器）"
 draft: false
 heroStyle: "background"

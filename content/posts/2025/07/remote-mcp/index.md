@@ -1,6 +1,8 @@
 ---
  title: "FastMCP（Streamable HTTP）とLiteLLMでツール呼び出し可能な対話アプリをお試しで作る"
  date: 2025-08-09T20:00:00+09:00
+ lastmod: 2025-08-09T20:00:00+09:00
+ imageFitFeature: contain
  description: "FastMCP（Streamable HTTP）でリモートMCPサーバーを立て、LiteLLM経由でLLMのツール呼び出しを行う最小構成の実装メモ。"
  summary: "FastMCPとLiteLLMを使って、郵便番号→住所取得ツールを呼び出す対話アプリを試作。セットアップからツール連携、再呼び出しまでを解説。"
  draft: false

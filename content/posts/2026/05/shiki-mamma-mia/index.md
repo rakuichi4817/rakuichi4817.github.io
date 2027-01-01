@@ -1,6 +1,7 @@
 ---
 title: "劇団四季『マンマ・ミーア！』観劇メモ"
 date: 2026-05-03T20:00:00+09:00
+lastmod: 2026-05-03T20:00:00+09:00
 description: "「ヴ～レ～ヴゥ～、ゥアハッ！」劇団四季『マンマ・ミーア！』を見てきました in KAAT神奈川芸術劇場。"
 summary: "「ヴ～レ～ヴゥ～、ゥアハッ！」劇団四季『マンマ・ミーア！』を見てきました in KAAT神奈川芸術劇場。"
 draft: false
@@ -98,7 +99,7 @@ _※特定のアーティストの曲を使って作られたミュージカル�
 今でもこのシーンを思い出しながら曲を聴いてます。
 
 
-<div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/alhVUKh36_Q?rel=0" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no" allow="accelerometer *; clipboard-write *; encrypted-media *; gyroscope *; picture-in-picture *; web-share *;" referrerpolicy="strict-origin"></iframe></div>
+{{< youtubeLite id="alhVUKh36_Q" label="映画版『マンマ・ミーア！』の動画を再生" params="rel=0" >}}
 
 ↑映画版の動画
 

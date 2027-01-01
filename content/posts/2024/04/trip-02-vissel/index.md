@@ -1,6 +1,7 @@
 ---
 title: 初国立競技場と品川IMAXのコナン
 date: 2024-04-28
+lastmod: 2024-04-28
 description: "国立競技場でヴィッセル、品川IMAXでコナンを見ました～"
 summary: "国立競技場でヴィッセル、品川IMAXでコナンを見ました～"
 draft: false

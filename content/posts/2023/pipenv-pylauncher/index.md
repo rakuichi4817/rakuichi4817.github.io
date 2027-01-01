@@ -1,6 +1,7 @@
 ---
 title: "Windows（Python Launcher）のPipenvでバージョンを指定して仮想環境を作ると失敗する問題の解決法"
 date: 2023-09-17
+lastmod: 2023-09-17
 description: "Windows上でPipenvを使用し、Pythonバージョンを指定して仮想環境を作成しようとしたとき、Python Launcher管理下にある指定Pythonバージョンを見つけられず、エラー「Warning: Python ○○ was not found on your system...」が出る問題の解決法をメモしておきます。"
 
 categories:

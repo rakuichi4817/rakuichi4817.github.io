@@ -1,6 +1,7 @@
 ---
 title: "チャットはメールのように文中で改行すべきではないと思う"
 date: 2022-07-05
+lastmod: 2022-07-05
 description: "読みやすいチャットの書き方について個人的なポイントを紹介します"
 draft: false
 heroStyle: "background"

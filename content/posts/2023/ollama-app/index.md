@@ -1,6 +1,9 @@
 ---
 title: "ollamaとstreamlitでお手軽LLMアプリ構築"
 date: 2023-12-26
+lastmod: 2023-12-26
+imageFit: contain
+imageFitFeature: contain
 description: "ローカル環境でLLMを動かせるollamaの公式DockerイメージとStreamlitを利用して簡単なアプリを作ってみました。"
 summary: "ローカル環境でLLMを動かせるollamaの公式DockerイメージとStreamlitを利用して簡単なアプリを作ってみました。"
 draft: false

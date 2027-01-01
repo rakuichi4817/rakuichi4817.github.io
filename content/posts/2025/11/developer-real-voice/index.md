@@ -1,6 +1,7 @@
 ---
 title: "プロダクト開発、現場のリアルはおもろい！～メタルギアの開発ドキュメンタリーを見て～"
 date: 2025-11-04T20:00:00+09:00
+lastmod: 2025-11-04T20:00:00+09:00
 description: "メタルギアの開発ドキュメンタリーを見て、プロダクト開発のリアルってやっぱおもろいなと思った話。きれいごとではなく、リアルな現場の声がおもろいからもっとみんな発信してほしいっていう話。"
 summary: "メタルギアの開発ドキュメンタリーを見て、プロダクト開発のリアルってやっぱおもろいなと思った話。きれいごとではなく、リアルな現場の声がおもろいからもっとみんな発信してほしいっていう話。"
 heroStyle: basic
@@ -24,7 +25,7 @@ tags:
 
 私の大好きな一言。これは、メタルギアソリッド4の特典映像として収録された、開発ドキュメンタリーに出てくるリードプログラマ是角さんの発言です。
 
-<div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/bZfM7i16Fgo?rel=0" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no" allow="accelerometer *; clipboard-write *; encrypted-media *; gyroscope *; picture-in-picture *; web-share *;" referrerpolicy="strict-origin"></iframe></div>
+{{< youtubeLite id="bZfM7i16Fgo" label="メタルギアソリッド4の開発ドキュメンタリーを再生" params="rel=0" >}}
 
 開発の期限も迫るさなか、製品としてのクオリティを高めようとする小島監督。様々な要素を入れるたびに発生するバグと向き合い続けるリードプログラマーの是角さん。
 

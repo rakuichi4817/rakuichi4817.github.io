@@ -1,6 +1,9 @@
 ---
 title: "Windows(CPU)にAnacondaでTensorFlow2.1.0とKeras2.3.1の導入"
 date: 2020-04-13T23:00:00+09:00
+lastmod: 2020-04-13T23:00:00+09:00
+imageFit: contain
+imageFitFeature: contain
 description: "Windows上にAnacondaでKerasの環境を作成します"
 draft: false
 aliases:

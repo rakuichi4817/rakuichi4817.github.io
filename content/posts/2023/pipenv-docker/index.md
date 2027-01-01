@@ -1,6 +1,7 @@
 ---
 title: "Pipenv、Docker（マルチステージビルド）、devcontainerで開発環境と本番環境を分ける"
 date: 2023-04-12
+lastmod: 2023-04-12
 description: PipenvでPythonのライブラリを管理しつつ、Dockerでマルチステージビルドを採用し、VSCodeのdevcontainerを利用して開発環境と本番環境を分ける方法についてメモ代わりにまとめます。サンプルアプリとしてStreamlitを採用しています
 categories:
  - テック系

@@ -1,6 +1,7 @@
 ---
 title: "GitHub Actions・pipenv・pytestで自動テストの練習"
 date: 2022-01-06T19:20:00+09:00
+lastmod: 2022-01-06T19:20:00+09:00
 description: "pipenv環境で作成したPythonプログラムの自動テストのために、GitHub Actionsとpytestのサンプルを作成しました。"
 aliases:
  - /posts/github-actions-pytest/

@@ -1,10 +1,12 @@
 ---
 title: "Keychron Q1 Maxの連続入力（チャタリング）問題への対応"
 date: 2026-05-02T20:00:00+09:00
+lastmod: 2026-05-02T20:00:00+09:00
 description: "Keychronキーボードの連続入力（チャタリング）問題が起きている人向け"
 summary: "Keychronキーボードの連続入力（チャタリング）問題が起きている人向け"
 draft: false
-heroStyle: "simple"
+imageFit: contain
+imageFitFeature: contain
 categories:
   - テック系
 tags:

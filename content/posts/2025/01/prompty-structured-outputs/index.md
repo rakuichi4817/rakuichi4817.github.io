@@ -1,6 +1,9 @@
 ---
 title: "PromptyでStructured Outputsを使ってみる"
 date: 2025-01-25
+lastmod: 2025-01-25
+imageFit: contain
+imageFitFeature: contain
 description: "生成AIのプロンプトをテンプレートファイルで管理できる「Prompty」でStructured Outputsを使ってみた"
 summary: "生成AIのプロンプトをテンプレートファイルで管理できる「Prompty」でStructured Outputsを使ってみた"
 draft: false

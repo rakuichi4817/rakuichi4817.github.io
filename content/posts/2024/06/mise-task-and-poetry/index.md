@@ -1,10 +1,10 @@
 ---
 title: miseとpoetryでPython環境構築 + miseのtask利用
 date: 2024-06-05
+lastmod: 2024-06-05
 description: "miseとpoetryでPython環境構築しつつ、miseをタスクランナーとしても使ってみる"
 summary: "miseとpoetryでPython環境構築しつつ、miseをタスクランナーとしても使ってみる"
 draft: false
-heroStyle: "simple"
 categories:
  - テック系
 tags:
@@ -24,7 +24,7 @@ tags:
 
 この記事で利用しているコードは、こちらにおいています。
 
-<div class="iframely-embed"><div class="iframely-responsive" style="height: 140px; padding-bottom: 0;"><a href="https://github.com/rakuichi4817/mise-sample" data-iframely-url="//iframely.net/zALDnXu?card=small"></a></div></div><script async src="//iframely.net/embed.js"></script>
+{{< linkCard url="https://github.com/rakuichi4817/mise-sample" title="rakuichi4817/mise-sample" description="miseとPoetryでStreamlitアプリを起動するサンプルコード" image="sample-app.png" >}}
 
 ## 前提
 
@@ -33,7 +33,7 @@ tags:
 
 ## Poetryとは
 
-PoetryはPythonライブラリを管理するツールの1つです。私は今までpipenvを使ってきましたが、練習も兼ねてPoetryを使っていきます。色々紹介記事がありますので参考に貼っておきます。（今回はpoetryを詳しく紹介するわけではないです。）
+PoetryはPythonライブラリを管理するツールの1つです。私は今までpipenvを使ってきましたが、練習も兼ねてPoetryを使っていきます。色々紹介記事がありますので参考に貼っておきます。{{< sidenote >}}今回はpoetryを詳しく紹介するわけではないです。{{< /sidenote >}}
 
 <iframe src="https://hatenablog-parts.com/embed?url=https%3A%2F%2Fvaaaaaanquish.hatenablog.com%2Fentry%2F2021%2F03%2F29%2F221715" title="pipとpipenvとpoetryの技術的・歴史的背景とその展望 - Stimulator" class="embed-card embed-blogcard" scrolling="no" frameborder="0" style="display: block; width: 100%; height: 190px; max-width: 500px; margin: 10px 0px;"></iframe>
 

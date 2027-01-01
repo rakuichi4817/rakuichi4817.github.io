@@ -1,6 +1,7 @@
 ---
 title: "WEXLEY SHELDRAKE BACKPACK 紹介"
 date: 2021-12-14T00:00:00+09:00
+lastmod: 2021-12-14T00:00:00+09:00
 description: "PC持ち運び時にも、普段使いにもピッタリのリュック、SHELDRAKE BACKPACKを購入しました"
 summary: "PC持ち運び時にも、普段使いにもピッタリのリュック、SHELDRAKE BACKPACKを購入しました"
 draft: false

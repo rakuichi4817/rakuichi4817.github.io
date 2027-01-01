@@ -1,6 +1,7 @@
 ---
 title: 劇団四季「アナと雪の女王」を見てきた
 date: 2024-07-18
+lastmod: 2024-07-18
 description: "「すこーしもさむくないわっ（扉バタンッ！）」ではなく「すこーしもさむくぅーないわぁーーっ！（暗転）」"
 summary: "「すこーしもさむくないわっ（扉バタンッ！）」ではなく「すこーしもさむくぅーないわぁーーっ！（暗転）」"
 draft: false
@@ -69,7 +70,7 @@ WATERS takeshibaというだけあって、涼し気な雰囲気で景色もよ�
 
 ↓ブロードウェイ版なら動画があった！とはいえ、やはり生のほうがイイ！！そして微妙に日本版と舞台装置が違う！！
 
-<div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/jrrQ8TX57aY?rel=0" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share;"></iframe></div>
+{{< youtubeLite id="jrrQ8TX57aY" label="ブロードウェイ版「ありのままで」の動画を再生" params="rel=0" >}}
 
 #### 全体的に心理描写が丁寧だったり、演出が楽しい
 
@@ -81,7 +82,7 @@ WATERS takeshibaというだけあって、涼し気な雰囲気で景色もよ�
 
 ブロードウェイ版なら動画があった！Part2↓
 
-<div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/MWZdLcKNMX4?rel=0" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share;"></iframe></div>
+{{< youtubeLite id="MWZdLcKNMX4" label="ブロードウェイ版「愛の何がわかる」の動画を再生" params="rel=0" >}}
 
 #### オラフのパペットええやん
 

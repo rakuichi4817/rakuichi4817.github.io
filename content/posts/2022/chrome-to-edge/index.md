@@ -1,6 +1,9 @@
 ---
 title: "脱chromeしてedgeに移行してみた"
 date: 2022-03-01T19:00:00+09:00
+lastmod: 2022-03-01T19:00:00+09:00
+imageFit: contain
+imageFitFeature: contain
 description: "なんとなくですがedgeに移行してみたのでその感想"
 draft: false
 aliases:

@@ -1,6 +1,9 @@
 ---
 title: "Ubuntu 18.04.4 LTSにElasticsearch、Logstash、Kibanaを導入"
 date: 2020-06-21
+lastmod: 2020-06-21
+imageFit: contain
+imageFitFeature: contain
 description: "UbuntuにElasticstackを導入してみます"
 draft: false
 aliases:

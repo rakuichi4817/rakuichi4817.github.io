@@ -1,6 +1,9 @@
 ---
 title: "Hugoのインストール方法（Windows）"
 date: 2019-01-21
+lastmod: 2019-01-21
+imageFit: contain
+imageFitFeature: contain
 description: "Hugoのインストール方法について簡単にまとめます"
 draft: false
 aliases:

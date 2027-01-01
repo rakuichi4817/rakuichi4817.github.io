@@ -1,10 +1,12 @@
 ---
 title: "miseとuvを利用したPython環境構築"
 date: 2025-07-20
+lastmod: 2025-07-20
 description: "miseとuvを利用したPython環境構築の方法を紹介します。"
 summary: "miseとuvを利用したPython環境構築の方法を紹介します。"
 draft: false
-heroStyle: simple
+imageFit: contain
+imageFitFeature: contain
 categories:
  - テック系
 tags:

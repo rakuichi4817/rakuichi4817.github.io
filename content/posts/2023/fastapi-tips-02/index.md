@@ -1,6 +1,8 @@
 ---
 title: "FastAPIのファイル構成"
 date: 2023-11-06
+lastmod: 2023-11-06
+imageFit: contain
 description: "ぼくがかんがえたさいきょうのFastAPIのファイル構成（最強ではないです）"
 summary: "ぼくがかんがえたさいきょうのFastAPIのファイル構成（最強ではないです）"
 draft: false

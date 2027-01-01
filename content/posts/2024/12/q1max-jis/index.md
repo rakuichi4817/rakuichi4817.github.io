@@ -1,10 +1,10 @@
 ---
 title: "Keychron Q1 Max QMK/VIA JIS バナナ軸 買ってみた"
 date: 2024-12-01
+lastmod: 2024-12-01
 description: "奮発して高級キーボードを買ってみたので、ゆるーく紹介。"
 summary: "奮発して高級キーボードを買ってみたので、ゆるーく紹介。"
 draft: false
-heroStyle: "simple"
 categories:
  - レビュー
 tags:
@@ -43,7 +43,7 @@ Keychron Q1 Maxは、プレート上のガスケットに加え、トップケ�
 
 この辺りのまじめな解説は、以下のYoutubeを参考にするとよいと思います（レビュー放棄）。わたしも購入の際は参考にしました。
 
-<div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/PNEyS6pC9po?rel=0" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share;"></iframe></div>
+{{< youtubeLite id="PNEyS6pC9po" label="Keychron Q1 Maxの解説動画を再生" params="rel=0" >}}
 
 ## 初めてのバナナ軸
 

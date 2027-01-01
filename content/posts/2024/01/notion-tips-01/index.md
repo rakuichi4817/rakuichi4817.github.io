@@ -1,10 +1,10 @@
 ---
 title: 「超」整理法でNotionのDBを“ほぼ1本化”してみた
 date: 2024-01-14
+lastmod: 2024-01-14
 description: カテゴリ分けは必ず破綻する！「超」整理法を参考に、NotionのDBを“ほぼ1本化”してみました
 summary: "カテゴリ分けは必ず破綻する！「超」整理法を参考に、NotionのDBを“ほぼ1本化”してみました"
 draft: false
-heroStyle: "simple"
 categories:
  - アイデア
 tags:

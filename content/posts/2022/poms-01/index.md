@@ -1,6 +1,8 @@
 ---
 title: "FastAPI×Streamlitでアプリ開発（Getリクエスト）"
 date: 2022-10-07
+lastmod: 2022-10-07
+imageFit: contain
 description: "FastAPIとStreamlitを用いて、Pythonだけでバックエンドとフロントエンドの両方を作ります。"
 draft: false
 aliases:

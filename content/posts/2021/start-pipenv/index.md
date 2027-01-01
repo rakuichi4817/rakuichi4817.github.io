@@ -1,6 +1,7 @@
 ---
 title: "脱AnacondaしてPipenvでPython環境作り"
 date: 2021-09-26
+lastmod: 2021-09-26
 description: "Pythonの環境作りをAnacondaからPipenvに変更しました"
 aliases:
   - /posts/start-pipenv/

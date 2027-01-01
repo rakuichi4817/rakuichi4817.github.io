@@ -1,6 +1,7 @@
 ---
 title: "Able CarryのMax Backpackを買ってみた"
 date: 2023-07-15
+lastmod: 2023-07-15
 description: "大きくて背負いやすいバックパックを求めて、Able CarryのMax Backpackを購入したので感想でもまとめてみます。"
 summary: "Able CarryのMax Backpackを購入したので感想でもまとめてみます。"
 draft: false
@@ -158,6 +159,6 @@ Max Backpackのグッドポイントの1つとして、PCなどを入れる収�
 
 ## その他参考になる動画
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/e4n3tlx0LZI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+{{< youtubeLite id="e4n3tlx0LZI" label="MAX BACKPACKの参考動画1を再生" >}}
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/F5wSYTzdOXQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+{{< youtubeLite id="F5wSYTzdOXQ" label="MAX BACKPACKの参考動画2を再生" >}}

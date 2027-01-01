@@ -1,6 +1,8 @@
 ---
 title: "Pydanticで定義したクエリパラメータをFastAPIのドキュメントに反映する"
 date: 2022-10-05
+lastmod: 2022-10-05
+imageFit: contain
 description: "Pydanticで定義したモデルを、FastAPIのクエリパラメータとしてDependsしたときに、自動生成されるOpenAPIに詳細情報（説明文）を表示させる方法。"
 aliases:
  - /posts/fastapi-tips-01/

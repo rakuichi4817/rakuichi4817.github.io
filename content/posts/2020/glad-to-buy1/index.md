@@ -1,6 +1,7 @@
 ---
 title: "2020年に買ってよかったもの vol.1"
 date: 2020-12-09
+lastmod: 2020-12-09
 description: "2020年に買ってよかったもの（mujina pcスタンド等）"
 draft: false
 heroStyle: "background"

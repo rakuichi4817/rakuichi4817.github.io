@@ -1,10 +1,10 @@
 ---
 title: "motoとpytestでlambdaにおけるS3接続のモックを使ったテスト"
 date: 2023-12-04
+lastmod: 2023-12-04
 description: "motoとpytestを用いて、S3上のファイルを取得するLambdaプログラムのローカルテストを試す"
 summary: "motoとpytestを用いて、S3上のファイルを取得するLambdaプログラムのローカルテストを試してみます"
 draft: false
-heroStyle:
 categories:
  - テック系
 tags:

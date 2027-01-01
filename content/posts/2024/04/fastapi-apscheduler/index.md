@@ -1,10 +1,11 @@
 ---
 title: APSchedulerを用いてFastAPIでジョブの定期実行
 date: 2024-04-25
+lastmod: 2024-04-25
 description: "APSchedulerを用いてFastAPIでジョブを定期実行してみました"
 summary: "APSchedulerを用いてFastAPIでジョブを定期実行してみました"
 draft: false
-heroStyle: "simple"
+imageFit: contain
 categories:
  - テック系
 tags:

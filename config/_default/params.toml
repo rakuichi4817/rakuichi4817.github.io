@@ -27,6 +27,7 @@ smartTOCHideUnfocusedChildren = false
 
 [header]
   layout = "fixed-fill-blur" # valid options: basic, fixed, fixed-fill, fixed-fill-blur
+  mobileMenuStyle = "dropdown"
 
 [footer]
   showMenu = true
@@ -36,14 +37,13 @@ smartTOCHideUnfocusedChildren = false
   showScrollToTop = true
 
 [homepage]
-  layout = "background" # valid options: page, profile, hero, card, background, custom
-  # homepageImage = "/img/iceland.jpg" # used in: hero, and card
+  layout = "background"
   showRecent = true
-  showRecentItems = 6
+  showRecentTitle = true
+  showRecentItems = 7
+  magazineView = true
   showMoreLink = true
   showMoreLinkDest = "/posts/"
-  cardView = true
-  cardViewScreenWidth = false
   layoutBackgroundBlur = true # only used when layout equals background
 
 [article]
@@ -53,6 +53,7 @@ smartTOCHideUnfocusedChildren = false
   showLikes = false
   showDateUpdated = true
   showAuthor = true
+  showAuthorBottom = true
   showHero = true
   heroStyle = "basic" # valid options: basic, big, background, thumbAndBackground
   layoutBackgroundBlur = true # only used when heroStyle equals background
@@ -61,16 +62,18 @@ smartTOCHideUnfocusedChildren = false
   showEdit = false
   editURL = ""
   editAppendPath = false
-  seriesOpened = true
+  seriesOpened = false
   showHeadingAnchors = true
   showPagination = true
   invertPagination = false
   showReadingTime = true
+  showReadingProgress = true
   showTableOfContents = true
   showRelatedContent = true
   relatedContentLimit = 3
   showTaxonomies = true
-  showAuthorsBadges = true 
+  showCategoriesInSecondaryColor = true
+  showAuthorsBadges = true
   showWordCount = false
   sharingLinks = [ "twitter", "facebook", "email"]
 
@@ -95,13 +98,14 @@ smartTOCHideUnfocusedChildren = false
 
 [taxonomy]
   showTermCount = true
+  orderByCount = true
   showHero = true
   heroStyle = "background" # valid options: basic, big, background, thumbAndBackground
   showBreadcrumbs = false
   showViews = false
   showLikes = false
   showTableOfContents = true
-  cardView = true
+  cardView = false
 
 [term]
   showHero = true
@@ -112,8 +116,8 @@ smartTOCHideUnfocusedChildren = false
   showTableOfContents = true
   groupByYear = true
   cardView = true
-  cardViewScreenWidth = true
-  
+  cardViewScreenWidth = false
+
 [firebase]
   # apiKey = ""
   # authDomain = ""

@@ -1,10 +1,12 @@
 ---
 title: "飲食店レビューからポエムを撲滅！OpenAI の Structured Outputを使ったテキスト抽出"
 date: 2024-11-22
+lastmod: 2024-11-22
 description: "Structured Outputを使って、飲食店のレビューから料理と関係のないポエミーな内容を抽出するプログラムを紹介します。"
 summary: "Structured Outputを使って、飲食店のレビューから料理と関係のないポエミーな内容を抽出するプログラムを紹介します。"
 draft: false
-heroStyle: "simple"
+imageFit: contain
+imageFitFeature: contain
 categories:
  - テック系
 tags:

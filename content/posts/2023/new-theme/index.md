@@ -1,10 +1,12 @@
 ---
 title: "ブログのテーマを「blowfish」に変えてみた"
 date: 2023-11-30
+lastmod: 2023-11-30
 description: "アウトプット強化月間のはずがブログのテーマ差し替えに時間を取られました..."
 summary: "アウトプット強化月間のはずがブログのテーマ差し替えに時間を取られました..."
 draft: false
-heroStyle:
+imageFit: contain
+imageFitFeature: contain
 categories:
  - テック系
 tags:

@@ -2,8 +2,8 @@ global:
   language: "🇯🇵"
 
 article:
-  date: "📅{{ .Date }}"
-  date_updated: "更新: {{ .Date }}"
+  date: '📅<span class="date-label"> 公開: </span>{{ .Date }}'
+  date_updated: "🔄 更新: {{ .Date }}"
   reading_time:
     one: "☕{{ .Count }}分"
     other: "☕{{ .Count }}分"

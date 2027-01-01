@@ -1,6 +1,7 @@
 ---
 title: "2022年振り返りと2023年の目標"
 date: 2022-12-31
+lastmod: 2022-12-31
 description: "お金は使ったけどもたくさんの経験ができた1年"
 heroStyle: "background"
 categories:

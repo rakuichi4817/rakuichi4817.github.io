@@ -1,6 +1,7 @@
 ---
 title: 2024年上半期振り返り
 date: 2024-06-30
+lastmod: 2024-06-30
 description: "2024年も上半期が終わるので振り返り"
 summary: "2024年も上半期が終わるので振り返り"
 draft: false

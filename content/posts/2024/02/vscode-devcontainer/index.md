@@ -1,6 +1,7 @@
 ---
 title: DevContainerがVSCodeの1.86以降コケるようになった
 date: 2024-02-06
+lastmod: 2024-02-06
 description: VSCodeのバージョンを1.86以上にすると、要件を満たさないコンテナでのDevContainer利用ができなくなったので対処法を調べました
 summary: VSCodeのバージョンを1.86以上にすると、要件を満たさないコンテナでのDevContainer利用ができなくなったので対処法を調べました
 draft: false

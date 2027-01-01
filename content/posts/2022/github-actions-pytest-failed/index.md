@@ -1,6 +1,7 @@
 ---
 title: "GitHub Actions・pytestで失敗した(Failed)時の挙動確認"
 date: 2022-01-18
+lastmod: 2022-01-18
 description: "シンプルにGitHub Actionsでpytestを動かし、テストが失敗した場合の挙動を見てみました。"
 aliases:
  - /posts/github-actions-pytest-failed/

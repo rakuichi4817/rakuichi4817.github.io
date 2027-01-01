@@ -1,6 +1,7 @@
 ---
 title: "J:COM NET 1GBコースを使ってみて"
 date: 2022-04-18T21:00:00+09:00
+lastmod: 2022-04-18T21:00:00+09:00
 description: "ひとり暮らしを始めてみて、初のJ:COM回線だったのでその感想"
 draft: false
 aliases:

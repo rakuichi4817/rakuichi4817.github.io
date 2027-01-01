@@ -1,0 +1,5 @@
+{{/* 公開日は更新日時と違い、常に日付だけを表示する。 */}}
+<time datetime="{{ . | time.Format "2006-01-02T15:04:05-07:00" }}">
+  {{- i18n "article.date" (dict "Date" (time.Format site.Language.Params.dateFormat .)) | safeHTML -}}
+</time>
+{{- /* Trim EOF */ -}}

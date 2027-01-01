@@ -1,6 +1,7 @@
 ---
 title: "2024年下半期の振り返りと2025年の目標"
 date: 2024-12-31
+lastmod: 2024-12-31
 description: "雑に振り返りと来年の抱負"
 summary: "雑に振り返りと来年の抱負"
 draft: false

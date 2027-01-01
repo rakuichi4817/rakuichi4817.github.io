@@ -1,0 +1,8 @@
+{{/* Blowfish はこの書式で公開日時と更新日時を比較する。日付だけの指定では時刻を省く。 */}}
+{{- $format := site.Language.Params.dateFormat -}}
+{{- if .Second -}}
+  {{- $format = printf "%s 15:04:05" $format -}}
+{{- else if or .Hour .Minute -}}
+  {{- $format = printf "%s 15:04" $format -}}
+{{- end -}}
+{{- return time.Format $format . -}}

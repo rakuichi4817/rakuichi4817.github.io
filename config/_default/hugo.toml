@@ -35,6 +35,22 @@ buildFuture = false
   author = "authors"
   series = "series"
 
+# カテゴリ一覧には、カテゴリごとの新着記事も載せる。
+[[cascade]]
+  [cascade.target]
+    kind = "taxonomy"
+    path = "/categories"
+  [cascade.params]
+    showArticles = true
+
+# シリーズ内の記事は年をまたいで並べる。
+[[cascade]]
+  [cascade.target]
+    kind = "term"
+    path = "/series/**"
+  [cascade.params]
+    groupByYear = false
+
 [sitemap]
   changefreq = 'always'
   filename = 'sitemap.xml'

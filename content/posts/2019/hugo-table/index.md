@@ -1,6 +1,9 @@
 ---
 title: "hugoでshortcodesを用いてtableにcssを適応"
 date: 2019-10-03
+lastmod: 2019-10-03
+imageFit: contain
+imageFitFeature: contain
 description: "shortcodesを用いてtableになんとかcssを適応します"
 draft: false
 aliases: ["/posts/hugo-table/"]

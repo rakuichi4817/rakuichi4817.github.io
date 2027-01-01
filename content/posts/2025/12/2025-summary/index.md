@@ -1,6 +1,7 @@
 ---
 title: "2025年の振り返りと来年の目標"
 date: 2025-12-29T15:00:00+09:00
+lastmod: 2025-12-29T15:00:00+09:00
 description: "毎年恒例の振り返りでございます"
 summary: "毎年恒例の振り返りでございます"
 heroStyle: background

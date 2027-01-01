@@ -1,10 +1,10 @@
 ---
 title: miseのインストールとPython環境の用意
 date: 2024-05-28
+lastmod: 2024-05-28
 description: "とりあえずmiseをインストールしてPythonの環境を雑に作ってみた"
 summary: "とりあえずmiseをインストールしてPythonの環境を雑に作ってみた"
 draft: false
-heroStyle: "simple"
 categories:
  - テック系
 tags:

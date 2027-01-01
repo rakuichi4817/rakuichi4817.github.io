@@ -1,10 +1,12 @@
 ---
 title: OSSの手書き風描画ツール「Excalidraw」を試す
 date: 2024-05-30
+lastmod: 2024-05-30
 description: "Mermaidにも対応したOSSの手書き風描画ツール「Excalidraw」を試してみた感想"
 summary: "Mermaidにも対応したOSSの手書き風描画ツール「Excalidraw」を試してみた感想"
 draft: false
-heroStyle: "simple"
+imageFit: contain
+imageFitFeature: contain
 categories:
  - テック系
 tags:

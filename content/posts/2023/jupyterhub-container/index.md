@@ -1,6 +1,9 @@
 ---
 title: "認証機能付きJupyterHub（Native Authenticator）をDockerで立てつつ永続化"
 date: 2023-12-20
+lastmod: 2023-12-20
+imageFit: contain
+imageFitFeature: contain
 description: "NativeAuthenticatorで認証機能をつけたJupyterHubをコンテナで立てつつ、各ユーザのサインイン情報と作成したファイルを永続化してみます。"
 summary: "NativeAuthenticatorで認証機能をつけたJupyterHubをコンテナで立てつつ、各ユーザのサインイン情報と作成したファイルを永続化してみます。"
 draft: false

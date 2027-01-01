@@ -1,10 +1,12 @@
 ---
 title: GitHub Actionsを用いてHugoで作成しているサイトのビルドとデプロイ
 date: 2024-09-29
+lastmod: 2024-09-29
 description: "GitHub Actionsを用いてHugoで作成しているサイトのビルドとデプロイ"
 summary: "GitHub Actionsを用いてHugoで作成しているサイトのビルドとデプロイ"
 draft: false
-heroStyle: "simple"
+imageFit: contain
+imageFitFeature: contain
 categories:
  - テック系
 tags:

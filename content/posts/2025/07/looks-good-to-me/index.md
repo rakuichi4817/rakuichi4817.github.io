@@ -1,6 +1,8 @@
 ---
 title: "コードレビューはコミュニケーション！『Looks Good to Me』読書ログ"
 date: 2025-07-19
+lastmod: 2025-07-19
+imageFitFeature: contain
 description: "コードレビューに関する『Looks Good to Me』を読んでみました。"
 summary: "コードレビューに関する『Looks Good to Me』を読んでみました。"
 draft: false

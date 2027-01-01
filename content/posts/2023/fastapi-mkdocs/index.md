@@ -1,6 +1,8 @@
 ---
 title: "FastAPI × MKDocs （ × Docker ）でAPIサーバとドキュメントページを同時に展開する"
 date: 2023-11-01
+lastmod: 2023-11-01
+imageFit: contain
 description: "MKDocsでビルドした静的ファイルを、FastAPI の StaticFiles を使ってサーバ起動時に同時に展開する方法についてメモ書き。（Dockerのマルチステージを使ってmkdocsの自動ビルドも）"
 summary: "MKDocsでビルドした静的ファイルを、FastAPI の StaticFiles を使ってサーバ起動時に同時に展開"
 categories:
