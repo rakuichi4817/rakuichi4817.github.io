@@ -1,5 +1,6 @@
 public
 resources/_gen/
+content/posts/**/featured-rakublog.webp
 .hugo_build.lock
 
 # OS / editor artifacts

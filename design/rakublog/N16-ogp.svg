@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1200" height="630" viewBox="0 0 1200 630" fill-rule="evenodd" role="img" aria-labelledby="title">
+  <title id="title">RakuBlog｜N16 OGP｜2段</title>
+  <g id="background" inkscape:label="背景" fill="#01052b" inkscape:groupmode="layer">
+    <rect id="canvas" inkscape:label="背景色" x="0" y="0" width="1200" height="630" />
+  </g>
+  <g id="symbol" inkscape:label="マークと水面" inkscape:groupmode="layer">
+    <g id="port-tower" inkscape:label="神戸ポートタワー" transform="translate(550.6 155)" fill="#f81a30" inkscape:groupmode="layer">
+      <g id="front-wing" inkscape:label="先端と上のウイング">
+        <rect x="-1.55" y="0" width="3.1" height="12" rx="1.55" id="antenna" inkscape:label="アンテナ" />
+        <path d="M-26.7 14.8Q-27.3 12.9-25 12.2C-13.2 8.2 13.2 8.2 25 12.2Q27.3 12.9 26.7 14.8L25.35 20.2Q24.94 21.65 23.75 20.3C20.1 16.35-20.1 16.35-23.75 20.3Q-24.94 21.65-25.35 20.2Z" id="deck" inkscape:label="展望台" />
+        <rect x="-12.95" y="27.25" width="25.9" height="3.25" rx=".65" id="axle" inkscape:label="上の横桟" />
+      </g>
+      <path d="M-4.7 16H4.7V29.2L3.47 31.1C3.47 41.1 3.36 50.55 4.55 55.6C5.43 59.32 6.1 60.53 6.1 65.6C6.1 72.1 4.02 74.19 4.02 80C4.02 98.2 3.17 112.3 2.05 129.37Q2 131.72 0 131.72Q-2 131.72-2.05 129.37C-3.17 112.3-4.02 98.2-4.02 80C-4.02 74.19-6.1 72.1-6.1 65.6C-6.1 60.53-5.43 59.32-4.55 55.6C-3.36 50.55-3.47 41.1-3.47 31.1L-4.7 29.2Z M-2.85 62A2.85 2.85 0 0 1 2.85 62V69.5A2.85 2.85 0 0 1-2.85 69.5Z" id="spine" inkscape:label="車体とコックピット" fill-rule="evenodd" />
+      <path d="M-31.5 132.4Q-30.3 128.95-28.18 125.96Q-27 124.24-25.26 124.24H-22.38C-19.63 124.24-19.9 127.83-12.3 127.83H-3.5Q-3.35 131.4-2.1 132.4Z M2.1 132.4Q3.35 131.4 3.5 127.83H12.3C19.9 127.83 19.63 124.24 22.38 124.24H25.26Q27 124.24 28.18 125.96Q30.3 128.95 31.5 132.4Z" id="rear-wing" inkscape:label="下のウイング" fill-rule="evenodd" />
+      <g id="right-side" inkscape:label="右側">
+        <rect x="14.05" y="22.36" width="8.34" height="12.67" rx="2.26" id="right-front" inkscape:label="右上のタイヤ" />
+        <rect x="10.1" y="110.25" width="9.04" height="13.07" rx="2.85" id="right-back" inkscape:label="右下のタイヤ" />
+        <path d="M17.68 37.5C14.52 47.1 9.68 54.23 9.68 65.8C9.68 84.22 23.36 99.1 25.58 120.58Q25.74 122.14 24.55 122.09Q23.6 122.1 23.38 120.91C18.91 100.09 7.26 84.4 7.26 65.8C7.26 55.06 12.28 46.4 15.64 36.94Q16.02 35.97 17.01 36.26Q17.95 36.55 17.68 37.5Z" id="right-outline" inkscape:label="外側の支柱" />
+        <path id="right-rib-1" inkscape:label="縦の支柱 1" d="M9.2 29.55H10.75L8.64 47.1H7.37Z" />
+        <path id="right-rib-2" inkscape:label="縦の支柱 2" d="M7.68 86H9.12L11.63 104.55H9.93Z" />
+        <path id="right-bar-1" inkscape:label="横桟 1" d="M3.1 37.3H16.5V39.04H3.1Z" />
+        <path id="right-bar-2" inkscape:label="横桟 2" d="M3.1 46.09H13.39V47.93H3.1Z" />
+        <path id="right-bar-3" inkscape:label="横桟 3" d="M3.7 54.91H10.67V56.62H3.7Z" />
+        <path id="right-bar-4" inkscape:label="横桟 4" d="M5.5 65H8.8V66.92H5.5Z" />
+        <path id="right-bar-5" inkscape:label="横桟 5" d="M3.75 76.8H10.67V78.6H3.75Z" />
+        <path id="right-bar-6" inkscape:label="横桟 6" d="M3.5 85.5H13.13V87.04H3.5Z" />
+        <path id="right-bar-7" inkscape:label="横桟 7" d="M3.4 94.24H16.85V96.04H3.4Z" />
+        <path id="right-bar-8" inkscape:label="横桟 8" d="M3 103.18H20.16L21.09 106.35H3Z" />
+      </g>
+      <g id="left-side" inkscape:label="左側" transform="scale(-1 1)">
+        <rect x="14.05" y="22.36" width="8.34" height="12.67" rx="2.26" id="left-front" inkscape:label="左上のタイヤ" />
+        <rect x="10.1" y="110.25" width="9.04" height="13.07" rx="2.85" id="left-back" inkscape:label="左下のタイヤ" />
+        <path d="M17.68 37.5C14.52 47.1 9.68 54.23 9.68 65.8C9.68 84.22 23.36 99.1 25.58 120.58Q25.74 122.14 24.55 122.09Q23.6 122.1 23.38 120.91C18.91 100.09 7.26 84.4 7.26 65.8C7.26 55.06 12.28 46.4 15.64 36.94Q16.02 35.97 17.01 36.26Q17.95 36.55 17.68 37.5Z" id="left-outline" inkscape:label="外側の支柱" />
+        <path id="left-rib-1" inkscape:label="縦の支柱 1" d="M9.2 29.55H10.75L8.64 47.1H7.37Z" />
+        <path id="left-rib-2" inkscape:label="縦の支柱 2" d="M7.68 86H9.12L11.63 104.55H9.93Z" />
+        <path id="left-bar-1" inkscape:label="横桟 1" d="M3.1 37.3H16.5V39.04H3.1Z" />
+        <path id="left-bar-2" inkscape:label="横桟 2" d="M3.1 46.09H13.39V47.93H3.1Z" />
+        <path id="left-bar-3" inkscape:label="横桟 3" d="M3.7 54.91H10.67V56.62H3.7Z" />
+        <path id="left-bar-4" inkscape:label="横桟 4" d="M5.5 65H8.8V66.92H5.5Z" />
+        <path id="left-bar-5" inkscape:label="横桟 5" d="M3.75 76.8H10.67V78.6H3.75Z" />
+        <path id="left-bar-6" inkscape:label="横桟 6" d="M3.5 85.5H13.13V87.04H3.5Z" />
+        <path id="left-bar-7" inkscape:label="横桟 7" d="M3.4 94.24H16.85V96.04H3.4Z" />
+        <path id="left-bar-8" inkscape:label="横桟 8" d="M3 103.18H20.16L21.09 106.35H3Z" />
+      </g>
+    </g>
+    <g id="comedy" inkscape:label="笑いの仮面" fill="#fff3d8" inkscape:groupmode="layer">
+      <path id="comedy-shape" inkscape:label="笑いの仮面の輪郭" d="M576 228.2C612.5 226.9 648.2 215.2 671.9 189.6C663.5 207.5 655.9 225.5 649.5 241.5C640.5 265.5 632.9 279.9 622.1 287.7H600.8C585.1 274.7 576.4 248.2 576 228.2Z M587.6 246.7C589.7 235.5 603.9 233.1 607.5 245.3Q596.9 239.2 587.6 246.7Z M618.1 243.2C621.6 230.2 635.2 228.9 639.6 242.1Q629.4 234.9 618.1 243.2Z M597.6 259.5Q613.3 265.6 628.3 256.6C624.8 274.3 603.4 279.2 597.6 259.5Z" fill-rule="evenodd" />
+    </g>
+    <g id="tragedy" inkscape:label="泣きの仮面" fill="#f0ce76" inkscape:groupmode="layer">
+      <path id="tragedy-shape" inkscape:label="泣きの仮面の輪郭" d="M656.9 232.2Q675.7 238.7 693.1 228.5C693.1 249 685.4 275.4 669.8 287.7H627.7C641.1 275.4 648.6 252.8 656.9 232.2Z M663.8 245.1Q673.3 253.5 683.2 244.8C680.8 255.9 666.7 256.7 663.8 245.1Z M646.1 273.2C649.6 260.1 668.4 258.8 672.4 273.1Q659.3 264.4 646.1 273.2Z" fill-rule="evenodd" />
+    </g>
+    <g id="water" inkscape:label="水面" fill="#fff3d8" inkscape:groupmode="layer">
+      <rect id="line-1" inkscape:label="水面 1" x="500.8" y="287.4" width="190.85" height="3.62" rx="1.81" />
+      <rect id="line-2" inkscape:label="水面 2" x="529.5" y="301.4" width="130" height="3.2" rx="1.6" />
+      <rect id="line-3" inkscape:label="水面 3" x="575" y="311.1" width="38.6" height="2.9" rx="1.45" />
+    </g>
+  </g>
+  <g id="wordmark" inkscape:label="RakuBlog" transform="translate(459 335) scale(0.3977433004 0.3966005666)" fill="#fff1cf" inkscape:groupmode="layer">
+    <g id="raku" inkscape:label="Raku">
+      <path id="letter-R" inkscape:label="R" d="M0 161.75L61.5 2.5H137C177 2.5 212 7 212 42C212 73 186 100 146.4 108.5L180.1 161.75H109.3L79.3 110.8L60.3 161.75Z M104.4 41.8L92.6 74H118.9C148 74 155.3 42 130 42Z" fill-rule="evenodd" />
+      <path id="letter-a" inkscape:label="a" d="M217.5 54C236 45.7 257 41.1 278.9 41.1C324.2 41.1 342.8 58 326 101.3L303.8 161.8H255.75L258.6 151.6C237 167.5 180 173 180 137.4C180 98 224 80 279.1 90.6C287 69 252 70.9 213.5 83.2Z M270.9 112.7C249 110.4 231.5 114.4 231.5 126.8C231.5 139.6 266.5 136.1 270.9 112.7Z" fill-rule="evenodd" />
+      <path id="letter-k" inkscape:label="k" d="M312.4 161.8L373.1 2.6H426.2L397.6 79.6L438.9 43.1H493.3L420.1 104.1L459 161.8H399.3L380.2 126.2L365.9 161.8Z" />
+      <path id="letter-u" inkscape:label="u" d="M494.8 43.5H547.5L521.5 111C515.9 132.1 543 128.9 549.7 110.6L576.4 43.4H629.3L585.3 161.8H533.9L537.2 152C512.6 169.6 446.5 174.7 466.5 118Z" />
+    </g>
+    <g id="blog" inkscape:label="Blog">
+      <path id="letter-B" inkscape:label="B" d="M108 328.6L173.7 175.4H275.1C304.6 175.4 326.5 182.1 326.5 204.1C326.5 223 308.1 237.3 288.2 243C303 247.2 311.7 258.4 309.1 275.3C303.7 308.1 270.9 328.6 225 328.6Z M222.4 207.9L213.7 229.1H244.7C262 229.1 271.3 208 251.8 208Z M201.3 259L190.5 285H227.5C249.3 285 258.7 259 234.5 259Z" fill-rule="evenodd" />
+      <path id="letter-l" inkscape:label="l" d="M296.5 328.7L353.8 175.2H408L351.6 328.7Z" />
+      <path id="letter-o" inkscape:label="o" d="M440.4 331C393.1 331 367 299.7 391.7 239.5C408.1 205.6 445.9 186.7 481 186.7C534.1 186.7 549.1 225.9 529.4 270.1C511.3 308 476.1 331 440.4 331Z M453 282.8C479.8 282.8 497.1 226.4 469.9 226.4C443.1 226.4 426.9 282.8 453 282.8Z" fill-rule="evenodd" />
+      <path id="letter-g" inkscape:label="g" d="M649.8 199.9L653.8 190H708.1L667.3 299C646.8 351.4 577.6 365.5 508.9 337.4L531.3 296C571 315.8 609.3 313.5 617.1 284.6C586 302 539.1 293.2 539.1 260.3C539.1 201.3 614.6 164.7 649.8 199.9Z M611.5 256C634.8 256 647.5 224.5 622.6 224.5C599.1 224.5 586.8 256 611.5 256Z" fill-rule="evenodd" />
+    </g>
+  </g>
+</svg>

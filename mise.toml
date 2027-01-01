@@ -1,5 +1,17 @@
 [tools]
 hugo = "0.173.2"
+uv = "0.14.0"
+
+[tasks.thumbnails]
+description = "個別画像のない記事のサムネイルを作る"
+run = "uv run scripts/thumbnails.py"
 
 [tasks.dev]
+description = "サムネイルを作ってブログをプレビューする"
+depends = ["thumbnails"]
 run = "hugo server --buildDrafts --buildFuture --disableFastRender --renderToMemory --bind 0.0.0.0"
+
+[tasks.build]
+description = "サムネイルを作って公開用サイトをビルドする"
+depends = ["thumbnails"]
+run = "hugo build --gc --minify"

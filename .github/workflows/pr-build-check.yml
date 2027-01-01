@@ -19,7 +19,7 @@ jobs:
           submodules: recursive
           fetch-depth: 0
 
-      - name: Hugoをセットアップ
+      - name: Hugoとuvをセットアップ
         uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
 
       - name: Hugoのキャッシュを復元
@@ -30,4 +30,4 @@ jobs:
           restore-keys: hugo-
 
       - name: ビルドを確認
-        run: hugo build --gc --minify --cacheDir "${{ runner.temp }}/hugo_cache"
+        run: mise run build -- --cacheDir "${{ runner.temp }}/hugo_cache"

@@ -5,6 +5,8 @@ lastmod: 2027-01-01T15:30:00+09:00
 description: "Blowfish 3.17.0とHugo 0.173.2にアップデートしました。雑誌風のレイアウトや画像の最適化、サイト内検索の設定例を紹介します。"
 summary: "年末の振り返りを書き終えたので、今度はブログの模様替え。"
 draft: false
+showHero: false
+images: ["img/rakublog-cover.jpg"]
 categories:
   - テック系
 tags:

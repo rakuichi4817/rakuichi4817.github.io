@@ -4,6 +4,8 @@ date: 2023-11-03T16:30:00
 lastmod: 2023-11-03T16:30:00
 description: "MongoDBをPyMongoで触っているときにドキュメントのバリューが辞書型（ネストしている）データの中から、特定の要素を削除（$unset）することがあったのでやり方のメモ"
 draft: false
+showHero: false
+images: ["img/rakublog-cover.jpg"]
 categories:
  - テック系
 tags:

@@ -4,7 +4,8 @@ date: 2019-11-01T12:00:00+09:00
 lastmod: 2019-11-01T12:00:00+09:00
 description: "楽天レシピAPIのカテゴリについて"
 draft: false
-heroStyle: background
+showHero: false
+images: ["img/rakublog-cover.jpg"]
 aliases:
  - /posts/rakuten-recipe-category/
 categories:

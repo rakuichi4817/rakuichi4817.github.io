@@ -10,8 +10,8 @@ hasCJKLanguage = true
   isoCode = "ja"
   rtl = false
   dateFormat = "2006/1/2"
-  logo = "img/logo-square.png"
-  # secondaryLogo = "PATH"
+  logo = "img/rakublog-logo.svg"
+  disableTextInHeader = true
   description = "ヴィッセルサポの気ままなブログ"
   copyright = "&copy; 2019 -{ year }, Rakuichi - All Rights Reserved"
 

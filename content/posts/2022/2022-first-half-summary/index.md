@@ -4,7 +4,8 @@ date: 2022-07-02
 lastmod: 2022-07-02
 description: "仕事・技術関連の2022年上半期振り返りと下半期に向けてを書いていきます"
 draft: false
-heroStyle: "background"
+showHero: false
+images: ["img/rakublog-cover.jpg"]
 categories:
  - 日常
 tags:

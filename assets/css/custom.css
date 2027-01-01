@@ -195,6 +195,15 @@ html:not(.dark) body:not(:has(#background-image, #background-image-main, #backgr
 }
 
 /* 固定ヘッダー */
+.main-menu .logo svg {
+    width: 4rem;
+    height: 4.125rem;
+}
+
+.dark .main-menu .logo svg {
+    fill: #fff2d7;
+}
+
 .mobile-menu-style-dropdown {
     max-width: calc(100vw - 3.5rem);
     max-height: calc(100dvh - 5.5rem);

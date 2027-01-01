@@ -16,7 +16,9 @@ mainSections = ["posts"]
 # robots = "all"
 
 defaultBackgroundImage = "img/2018_vissel.jpg"
-defaultFeaturedImage = "img/top-cover.jpg"
+defaultFeaturedImage = "img/rakublog-cover.jpg"
+# Hugoが記事画像を見つけられない場合のOGPとXカード用画像
+images = ["img/rakublog-cover.jpg"]
 
 highlightCurrentMenuArea = true
 smartTOC = true
