@@ -112,8 +112,7 @@ main > section:has(.article-link--lead) {
     }
 }
 
-/* 長いタイトルの末尾に数文字だけ残るのを防ぐ */
-#single_header h1,
+/* カードのタイトルは各行の長さをそろえる */
 .article-link--card h2 {
     text-wrap: balance;
 }
