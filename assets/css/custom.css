@@ -3,9 +3,12 @@ html {
     font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Helvetica Neue", Helvetica, "Hiragino Sans", Arial, "Yu Gothic", Meiryo, sans-serif;
 }
 
+.article-content {
+    line-height: 1.7;
+}
+
 .article-content p {
     font-family: "Sawarabi Gothic", "Zen Kaku Gothic New", "Noto Sans JP", "Helvetica Neue", Helvetica, "Hiragino Sans", Arial, "Yu Gothic", Meiryo, sans-serif;
-    line-height: 1.85;
 }
 
 /* 目次の見出し・PCの目次・本文上下のシリーズ欄 */
@@ -18,14 +21,6 @@ html {
 @media (width < 768px) {
     h1 {
         font-size: 1.8rem;
-    }
-
-    .article-content {
-        font-size: 0.9375rem;
-    }
-
-    .article-content p {
-        line-height: 1.75;
     }
 }
 
